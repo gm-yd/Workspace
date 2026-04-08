@@ -1,0 +1,15 @@
+# Squarebrain — gitignore
+
+# Cloned external repos (kept locally, not committed)
+ψ/learn/**/origin
+ψ/incubate/
+
+# Ephemeral research / scratch
+ψ/active/
+.tmp/
+
+# OS / editor
+.DS_Store
+*.swp
+.idea/
+.vscode/
